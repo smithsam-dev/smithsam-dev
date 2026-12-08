@@ -5,7 +5,7 @@
 
 Turning caffeine into code, bugs into features, and curiosity into commits.
 
-Currently debugging life. `// TODO:. An arcade maze built from the last year of contributions, one pellet per day and bigger on busier days, with the name in neon over it. A demo game plays: the chomper eats its way to a power pellet (one of the busiest days) and then eats the ghosts, which are the featured repositories. 442 contributions on 24 active days; best day 68; longest streak 16 days." src="./assets/pacman-hero-light.svg" width="100%">
+Currently debugging life. `// TODO:. An arcade maze built from the last year of contributions, one pellet per day and bigger on busier days, with the name in neon over it. A demo game plays: the chomper eats its way to a power pellet (one of the busiest days) and then eats the ghosts, which are the featured repositories. 443 contributions on 24 active days; best day 68; longest streak 16 days." src="./assets/pacman-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -21,7 +21,7 @@ Currently debugging life. `// TODO:</p>
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-score-dark.svg">
-  <img alt="Scoreboard. Meet the ghosts, one per featured project: Web-Pro, blahhh, Got-ArT-, Structify. High scores: 442 contributions, 24 active days, a 16-day streak, 68 on the best day (November 29), 1 stars, 0 followers, 1 year on GitHub. Bonus items, the languages: Java 67%, HTML 27%, Python 6%." src="./assets/pacman-score-light.svg" width="100%">
+  <img alt="Scoreboard. Meet the ghosts, one per featured project: Web-Pro, blahhh, Got-ArT-, Structify. High scores: 443 contributions, 24 active days, a 16-day streak, 68 on the best day (November 29), 1 stars, 0 followers, 1 year on GitHub. Bonus items, the languages: Java 67%, HTML 27%, Python 6%." src="./assets/pacman-score-light.svg" width="100%">
 </picture>
 </p>
 
