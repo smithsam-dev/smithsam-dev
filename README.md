@@ -1,11 +1,11 @@
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/fathom-hero-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-hero-dark.svg">
   <img alt="sudoMyBad: CS undergrad | Cybersecurity enthusiast 🔐
 
 Turning caffeine into code, bugs into features, and curiosity into commits.
 
-Currently debugging life. `// TODO:. Cinematic title card: the camera descends onto a reef grown from the last 52 weeks of contributions, fish named after featured repositories swim past, and a depth gauge settles at 436 metres, the twilight zone." src="./assets/fathom-hero-light.svg" width="100%">
+Currently debugging life. `// TODO:. An arcade maze built from the last year of contributions, one pellet per day and bigger on busier days, with the name in neon over it. A demo game plays: the chomper eats its way to a power pellet (one of the busiest days) and then eats the ghosts, which are the featured repositories. 440 contributions on 24 active days; best day 68; longest streak 16 days." src="./assets/pacman-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -16,57 +16,30 @@ Turning caffeine into code, bugs into features, and curiosity into commits.
 Currently debugging life. `// TODO:</p>
 
 
-## 💻 Tech Stack
-
-### 👨‍💻 Programming Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### 🌐 Full-Stack Development
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-### 🔐 Cybersecurity & Networking
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Networking](https://img.shields.io/badge/Computer_Networking-0078D4?style=for-the-badge&logo=cisco&logoColor=white)
-
-### 🛠️ Tools & IDEs
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
-
-
-#### Dive log
+#### Scoreboard
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/fathom-log-dark.svg">
-  <img alt="The last 365 days as a dive: 436 metres down at one metre per contribution, reaching the twilight zone (the twilight zone on November 29). 23 active days, longest streak 15 days, longest break 166 days, 0 followers, 1 stars, 1 year on GitHub. Languages: Java 67%, HTML 27%, Python 6%." src="./assets/fathom-log-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-score-dark.svg">
+  <img alt="Scoreboard. Meet the ghosts, one per featured project: Web-Pro, blahhh, Got-ArT-, Structify. High scores: 440 contributions, 24 active days, a 16-day streak, 68 on the best day (November 29), 1 stars, 0 followers, 1 year on GitHub. Bonus items, the languages: Java 67%, HTML 27%, Python 6%." src="./assets/pacman-score-light.svg" width="100%">
 </picture>
 </p>
 
 <details>
-<summary><sub>Reading the dive log</sub></summary>
+<summary><sub>How to read the board</sub></summary>
 
-- **Depth:** one metre per contribution in the last 12 months. 436 m puts you in the twilight zone. The zones are the ocean’s real ones: sunlit to 200 m, twilight to 1,000 m, midnight to 4,000 m, abyssal to 6,000 m and hadal below that, down to the Challenger Deep at 10,935 m.
-- **The descent:** your year as one dive, left to right. The line drops as contributions add up and runs flat through breaks. Each bubble is an active day; bigger bubbles are busier days. You reached the twilight zone on November 29.
-- **Logbook:** bottom time is active days, longest dive is the longest streak, safety stop is the longest break, visibility is followers, treasure is stars, and time in the water is years on GitHub.
-- **Species spotted:** language share by bytes across public repositories. The Latin is made up.
-- **On sonar:** featured repositories. The nearer the centre, the more stars.
-- **The opening shot:** the reef is the last 52 weeks, one coral per week. Taller corals are busier weeks, and each glowing polyp is one active day. The fish are featured repositories, sized by stars.
+- **The maze is your year:** one column per week of the last 12 months and one row per weekday (Sunday on top), like the contribution calendar. Every day is a pellet, bigger and brighter on busier days; a faint dot is a day off.
+- **Power pellets** are your busiest days. In the demo, the chomper eats its way to one of them and powers up.
+- **The ghosts** are your featured repos, one each. Once it's powered up, the chomper eats them, and each one pops its stars before floating home to the pen.
+- **The walls** are generated from your username and mirrored like an arcade board, so every board is different. The tunnel on Wednesdays wraps around.
+- **HUD:** the score is your contributions over the year, alongside your best day, your longest streak, and your level: years on GitHub.
+- **High scores** are your numbers, ranked the way an arcade ranks them. **Bonus items** are your languages by share of code.
 
-<sub>Artwork: original animated SVG, generated by README Templates · template: Fathom. Motion stops if your system asks for reduced motion.</sub>
+<sub>Artwork: original animated SVG, generated by README Templates · template: Pacman. Motion stops if your system asks for reduced motion.</sub>
 
 </details>
 
-#### Sightings
+#### The ghosts
 
 - **[Web-Pro](https://github.com/smithsam-dev/Web-Pro)**  
   <sub>HTML · ★ 1</sub>
@@ -75,9 +48,11 @@ Currently debugging life. `// TODO:</p>
 - **[Structify](https://github.com/smithsam-dev/Structify)**  
   <sub>Java</sub>
 
+**Power-ups:** Java · HTML · Python
+
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/fathom-end-dark.svg">
-  <img alt="Back at the surface beside a diver-down buoy and a message in a bottle. Thanks for diving in. The water’s fine. Come say hi." src="./assets/fathom-end-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-end-dark.svg">
+  <img alt="End card: an arcade intermission, a ghost chasing the chomper across the screen and a giant chomper chasing it back. Then the sign-off: Thanks for playing!" src="./assets/pacman-end-light.svg" width="100%">
 </picture>
 </p>
