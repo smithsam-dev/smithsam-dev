@@ -1,46 +1,19 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-hero-dark.svg">
-  <img alt="sudoMyBad: CS undergrad | Cybersecurity enthusiast 🔐
+  <img alt="SudoSmith: CS undergrad | Cybersecurity enthusiast 🔐
 
 Turning caffeine into code, bugs into features, and curiosity into commits.
 
-Currently debugging life. `// TODO:. An arcade maze built from the last year of contributions, one pellet per day and bigger on busier days, with the name in neon over it. A demo game plays: the chomper eats its way to a power pellet (one of the busiest days) and then eats the ghosts, which are the featured repositories. 440 contributions on 24 active days; best day 68; longest streak 16 days." src="./assets/pacman-hero-light.svg" width="100%">
+Currently debugging life. `// TODO:. An arcade maze built from the last year of contributions, one pellet per day and bigger on busier days, with the name in neon over it. A demo game plays: the chomper eats its way to a power pellet (one of the busiest days) and then eats the ghosts, which are the featured repositories. 442 contributions on 24 active days; best day 68; longest streak 16 days." src="./assets/pacman-hero-light.svg" width="100%">
 </picture>
 </p>
 
-<p align="center"><b>sudoMyBad</b> · CS undergrad | Cybersecurity enthusiast 🔐
+<p align="center"><b>SudoSmith</b> · CS undergrad | Cybersecurity enthusiast 🔐
 
 Turning caffeine into code, bugs into features, and curiosity into commits.
 
 Currently debugging life. `// TODO:</p>
-
-
-## 💻 Tech Stack
-
-### 👨‍💻 Programming Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### 🌐 Full-Stack Development
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-### 🔐 Cybersecurity & Networking
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Networking](https://img.shields.io/badge/Computer_Networking-0078D4?style=for-the-badge&logo=cisco&logoColor=white)
-
-### 🛠️ Tools & IDEs
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
 
 
 #### Scoreboard
@@ -48,7 +21,7 @@ Currently debugging life. `// TODO:</p>
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-score-dark.svg">
-  <img alt="Scoreboard. Meet the ghosts, one per featured project: Web-Pro, blahhh, Got-ArT-, Structify. High scores: 440 contributions, 24 active days, a 16-day streak, 68 on the best day (November 29), 1 stars, 0 followers, 1 year on GitHub. Bonus items, the languages: Java 67%, HTML 27%, Python 6%." src="./assets/pacman-score-light.svg" width="100%">
+  <img alt="Scoreboard. Meet the ghosts, one per featured project: Web-Pro, blahhh, Got-ArT-, Structify. High scores: 442 contributions, 24 active days, a 16-day streak, 68 on the best day (November 29), 1 stars, 0 followers, 1 year on GitHub. Bonus items, the languages: Java 67%, HTML 27%, Python 6%." src="./assets/pacman-score-light.svg" width="100%">
 </picture>
 </p>
 
